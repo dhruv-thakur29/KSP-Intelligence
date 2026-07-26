@@ -1,0 +1,83 @@
+"""
+Re-export surface for `app.api.deps`.
+
+Every route module under `app/api/routes/` already imports its
+dependencies from `app.api.deps` (that module is the single source of
+truth for session/service wiring). This module exists only so
+`app.api.dependencies` is also a valid, documented import path without
+duplicating any dependency-construction logic.
+"""
+
+from app.api.deps import (
+    CrimeCategoryService,
+    CrimeRecordService,
+    CrimeTimelineEventService,
+    CriminalDetailService,
+    DistrictService,
+    EvidenceService,
+    FIRAccusedService,
+    FIRCategoryService,
+    FIRService,
+    FIRVictimService,
+    InvestigationAssignmentService,
+    OfficerDetailService,
+    PaginationDep,
+    PaginationParams,
+    PersonService,
+    PoliceStationService,
+    SessionDep,
+    VictimDetailService,
+    get_crime_category_service,
+    get_crime_record_service,
+    get_crime_timeline_event_service,
+    get_criminal_detail_service,
+    get_db,
+    get_district_service,
+    get_evidence_service,
+    get_fir_accused_service,
+    get_fir_category_service,
+    get_fir_service,
+    get_fir_victim_service,
+    get_investigation_assignment_service,
+    get_officer_detail_service,
+    get_person_service,
+    get_police_station_service,
+    get_victim_detail_service,
+)
+
+__all__ = [
+    "SessionDep",
+    "PaginationDep",
+    "PaginationParams",
+    "get_db",
+    "get_district_service",
+    "get_police_station_service",
+    "get_crime_category_service",
+    "get_person_service",
+    "get_officer_detail_service",
+    "get_criminal_detail_service",
+    "get_victim_detail_service",
+    "get_fir_service",
+    "get_crime_record_service",
+    "get_crime_timeline_event_service",
+    "get_evidence_service",
+    "get_fir_accused_service",
+    "get_fir_victim_service",
+    "get_fir_category_service",
+    "get_investigation_assignment_service",
+    "DistrictService",
+    "PoliceStationService",
+    "CrimeCategoryService",
+    "PersonService",
+    "OfficerDetailService",
+    "CriminalDetailService",
+    "VictimDetailService",
+    "FIRService",
+    "CrimeRecordService",
+    "CrimeTimelineEventService",
+    "EvidenceService",
+    "FIRAccusedService",
+    "FIRVictimService",
+    "FIRCategoryService",
+    "InvestigationAssignmentService",
+]
